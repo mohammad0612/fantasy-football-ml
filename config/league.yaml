@@ -1,0 +1,15 @@
+teams: 10
+starters:
+  QB: 1
+  RB: 2
+  WR: 2
+  TE: 1
+  FLEX: 2
+  SUPERFLEX: 0
+bench_slots: 6
+scoring:
+  format: full_ppr
+  ppr: 1.0
+  passing_td: 4.0
+  rushing_td: 6.0
+  receiving_td: 6.0
